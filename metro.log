@@ -1,0 +1,179 @@
+
+> ira-intelligence@1.0.0 start
+> react-native start
+
+● Validation Warning:
+
+  Unknown option "server.tls" with value false was found.
+  This is probably a typing mistake. Fixing it will remove this message.
+
+● Validation Warning:
+
+  Unknown option "watcher.unstable_lazySha1" with value true was found.
+  This is probably a typing mistake. Fixing it will remove this message.
+
+● Validation Warning:
+
+  Unknown option "watcher.unstable_autoSaveCache" with value {"debounceMs": 5000, "enabled": true} was found.
+  This is probably a typing mistake. Fixing it will remove this message.
+
+info Welcome to React Native v0.73
+info Starting dev server on port 8081...
+
+                        ▒▒▓▓▓▓▒▒
+                     ▒▓▓▓▒▒░░▒▒▓▓▓▒
+                  ▒▓▓▓▓░░░▒▒▒▒░░░▓▓▓▓▒
+                 ▓▓▒▒▒▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▓▓
+                 ▓▓░░░░░▒▓▓▓▓▓▓▒░░░░░▓▓
+                 ▓▓░░▓▓▒░░░▒▒░░░▒▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▒▒▒▒▓▓▓▓▒░░▓▓
+                 ▓▓░░▓▓▓▓▓▓▓▓▓▓▓▓▓▒░░▓▓
+                 ▓▓▒░░▒▒▓▓▓▓▓▓▓▓▒░░░▒▓▓
+                  ▒▓▓▓▒░░░▒▓▓▒░░░▒▓▓▓▒
+                     ▒▓▓▓▒░░░░▒▓▓▓▒
+                        ▒▒▓▓▓▓▒▒
+
+
+                Welcome to Metro v0.80.12
+              Fast - Scalable - Integrated
+
+
+info React Native v0.85.0 is now available (your project is running on v0.73.4).
+info Changelog: https://github.com/facebook/react-native/releases/tag/v0.85.0
+info Diff: https://react-native-community.github.io/upgrade-helper/?from=0.85.0
+info For more info, check out "https://reactnative.dev/docs/upgrading?os=macos".
+info Dev server ready
+ BUNDLE  ./index.js 
+
+ LOG  Running "IraIntelligence" with {"rootTag":11}
+ BUNDLE  ./index.js 
+
+ LOG  Running "IraIntelligence" with {"rootTag":11}
+ BUNDLE  ./index.js 
+
+ LOG  Running "IraIntelligence" with {"rootTag":11}
+ BUNDLE  ./index.js 
+
+ LOG  Running "IraIntelligence" with {"rootTag":11}
+ ERROR  ReferenceError: Property 'SuggestionEngine' doesn't exist
+
+This error is located at:
+    in HomeScreen (created by SceneView)
+    in StaticContainer
+    in EnsureSingleNavigator (created by SceneView)
+    in SceneView (created by SceneView)
+    in RCTView (created by View)
+    in View (created by DebugContainer)
+    in DebugContainer (created by MaybeNestedStack)
+    in MaybeNestedStack (created by SceneView)
+    in RCTView (created by View)
+    in View (created by SceneView)
+    in RNSScreen
+    in Unknown (created by InnerScreen)
+    in Suspender (created by Freeze)
+    in Suspense (created by Freeze)
+    in Freeze (created by DelayedFreeze)
+    in DelayedFreeze (created by InnerScreen)
+    in InnerScreen (created by Screen)
+    in Screen (created by SceneView)
+    in SceneView (created by NativeStackViewInner)
+    in Suspender (created by Freeze)
+    in Suspense (created by Freeze)
+    in Freeze (created by DelayedFreeze)
+    in DelayedFreeze (created by ScreenStack)
+    in RNSScreenStack (created by ScreenStack)
+    in ScreenStack (created by NativeStackViewInner)
+    in NativeStackViewInner (created by NativeStackView)
+    in RNCSafeAreaProvider (created by SafeAreaProvider)
+    in SafeAreaProvider (created by SafeAreaProviderCompat)
+    in SafeAreaProviderCompat (created by NativeStackView)
+    in NativeStackView (created by NativeStackNavigator)
+    in PreventRemoveProvider (created by NavigationContent)
+    in NavigationContent
+    in Unknown (created by NativeStackNavigator)
+    in NativeStackNavigator (created by App)
+    in EnsureSingleNavigator
+    in BaseNavigationContainer
+    in ThemeProvider
+    in NavigationContainerInner (created by App)
+    in App
+    in RCTView (created by View)
+    in View (created by AppContainer)
+    in RCTView (created by View)
+    in View (created by AppContainer)
+    in AppContainer
+    in IraIntelligence(RootComponent), js engine: hermes
+ ERROR  ReferenceError: Property 'SuggestionEngine' doesn't exist
+
+This error is located at:
+    in HomeScreen (created by SceneView)
+    in StaticContainer
+    in EnsureSingleNavigator (created by SceneView)
+    in SceneView (created by SceneView)
+    in RCTView (created by View)
+    in View (created by DebugContainer)
+    in DebugContainer (created by MaybeNestedStack)
+    in MaybeNestedStack (created by SceneView)
+    in RCTView (created by View)
+    in View (created by SceneView)
+    in RNSScreen
+    in Unknown (created by InnerScreen)
+    in Suspender (created by Freeze)
+    in Suspense (created by Freeze)
+    in Freeze (created by DelayedFreeze)
+    in DelayedFreeze (created by InnerScreen)
+    in InnerScreen (created by Screen)
+    in Screen (created by SceneView)
+    in SceneView (created by NativeStackViewInner)
+    in Suspender (created by Freeze)
+    in Suspense (created by Freeze)
+    in Freeze (created by DelayedFreeze)
+    in DelayedFreeze (created by ScreenStack)
+    in RNSScreenStack (created by ScreenStack)
+    in ScreenStack (created by NativeStackViewInner)
+    in NativeStackViewInner (created by NativeStackView)
+    in RNCSafeAreaProvider (created by SafeAreaProvider)
+    in SafeAreaProvider (created by SafeAreaProviderCompat)
+    in SafeAreaProviderCompat (created by NativeStackView)
+    in NativeStackView (created by NativeStackNavigator)
+    in PreventRemoveProvider (created by NavigationContent)
+    in NavigationContent
+    in Unknown (created by NativeStackNavigator)
+    in NativeStackNavigator (created by App)
+    in EnsureSingleNavigator
+    in BaseNavigationContainer
+    in ThemeProvider
+    in NavigationContainerInner (created by App)
+    in App
+    in RCTView (created by View)
+    in View (created by AppContainer)
+    in RCTView (created by View)
+    in View (created by AppContainer)
+    in AppContainer
+    in IraIntelligence(RootComponent), js engine: hermes
+ BUNDLE  ./index.js 
+
+ LOG  Running "IraIntelligence" with {"rootTag":11}
+ BUNDLE  ./index.js 
+
+ LOG  Running "IraIntelligence" with {"rootTag":11}
+ BUNDLE  ./index.js 
+
+ LOG  Running "IraIntelligence" with {"rootTag":11}
+metro-file-map: watch error:
+  Error: ECANCELED: operation canceled, read
+    at Object.readSync (node:fs:751:18)
+    at fs.readSync (/Users/anandsingh/Desktop/App_dev_Assingment/IraIntelligence/node_modules/graceful-fs/polyfills.js:154:28)
+    at tryReadSync (node:fs:425:20)
+    at Object.readFileSync (node:fs:471:19)
+    at getContent (/Users/anandsingh/Desktop/App_dev_Assingment/IraIntelligence/node_modules/metro-file-map/src/worker.js:44:20)
+    at Object.worker (/Users/anandsingh/Desktop/App_dev_Assingment/IraIntelligence/node_modules/metro-file-map/src/worker.js:83:20)
+    at FileMap._processFile (/Users/anandsingh/Desktop/App_dev_Assingment/IraIntelligence/node_modules/metro-file-map/src/index.js:383:12)
+    at /Users/anandsingh/Desktop/App_dev_Assingment/IraIntelligence/node_modules/metro-file-map/src/index.js:732:26
+
+ BUNDLE  ./index.js 
+
+ LOG  Running "IraIntelligence" with {"rootTag":11}
+ BUNDLE  ./index.js 
+
+ LOG  Running "IraIntelligence" with {"rootTag":11}
